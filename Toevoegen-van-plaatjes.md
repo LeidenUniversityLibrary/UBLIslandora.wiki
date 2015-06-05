@@ -1,0 +1,9 @@
+- log in onder een rol met voldoende rechten
+- open de collectie waaraan het item toegevoegd moet worden. De collectie moet plaatjes ondersteunen.
+- klik op 'manage'
+- klik op 'Add an object to this collection'
+- optioneel: selecteer het juiste content type en druk op 'next'. Bijvoorbeeld bij een enkele TIF plaatje kies je 'Islandora Large Image Content Model'.
+- optioneel: selecteer een formulier en druk op 'next'. 
+- Vul het formulier in en druk op 'next'.
+- Kies een bestand door op 'Choose File' te klikken en het juiste bestand te selecteren.
+- Klik op 'Ingest'
