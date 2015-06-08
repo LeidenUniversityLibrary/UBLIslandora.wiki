@@ -1,1 +1,10 @@
-invullen
+- log in onder een rol met voldoende rechten
+- open het boek waar het omgaat. Als er nog geen boek is, [maak een boek aan](Maak een boek aan).
+- klik op 'manage'
+- klik op 'book'
+- klik op:
+    - 'Add Page' om een pagina aan het boek toe te voegen
+    - 'Add Zipped Pages' om meerdere pagina's aan het boek toe te voegen
+- kies een bestand door op 'Choose File' te klikken en het juiste bestand te selecteren.
+- optioneel: wijzig de taal waarin de bladzijdes zijn geschreven of kies 'do not perform OCR' om niet te OCRen
+- klik op 'Add files'
