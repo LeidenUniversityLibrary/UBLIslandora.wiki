@@ -20,4 +20,4 @@ open de folder van het theme</code>
 <li>diverse aanpassingen in de css gemaakt om de kleuren en stijl'Leidsch' te maken
 	<code>edit in het bestand: /var/www/drupal/drupal-7.36/sites/all/themes/student_zen_theme/css/styles.css</code>
 	<code>of styles.css de beste locatie is om aanpassingen te doen moet nog nader uitgezocht worden.</code>
-<li>[Youtube - Drupal 7: Basic Theming with Zen and CSS](https://www.youtube.com/watch?v=sCg4sTA3DlQ#t)
+<li>[Youtube - Drupal 7: Basic Theming with Zen and CSS](http://drupalonlinetraining.com/youtube/linwclark/drupal-7-basic-theming-zen-and-css)
