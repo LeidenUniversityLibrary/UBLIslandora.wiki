@@ -4,4 +4,4 @@
 - klik op 'Add an object to this collection'
 - Kies 'Islandora Internet Archive Book Content Model' uit de list en druk op 'next'.
 - Vul het formulier in en druk op 'ingest'.
-- Voer de volgende stappen uit: [Toevoegen van plaatjes]
+- Voer de volgende stappen uit: [Toevoegen van bladzijdes aan een boek](Toevoegen van bladzijdes aan een boek)
