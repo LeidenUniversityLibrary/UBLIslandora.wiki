@@ -1,6 +1,6 @@
-ga naar de Drupal folder om het theme te installeren
-	cd /var/www/drupal/current/sites/default
-installeer het Zen theme (dit Theme ondersteunt Responsive design, is gebaseerd op de nieuwse technieken (HTML5 en CSS3), standaard is de opmaak eenvoudig waardoor alleen opmaak toegevoegd hoeft te worden en niet verwijderd, veel gebruikt en aktueel doorontwikkeld.
+<li>ga naar de Drupal folder om het theme te installeren
+	<code>cd /var/www/drupal/current/sites/default</code>
+<li>installeer het Zen theme (dit Theme ondersteunt Responsive design, is gebaseerd op de nieuwse technieken (HTML5 en CSS3), standaard is de opmaak eenvoudig waardoor alleen opmaak toegevoegd hoeft te worden en niet verwijderd, veel gebruikt en aktueel doorontwikkeld.
 	drush dl zen
 enable het Xen theme
 	drush pm-enable zen
