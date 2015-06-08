@@ -1,3 +1,7 @@
 - log in onder een rol met voldoende rechten
-- open de collectie waar het boek in hoort
-
+- open de collectie waaraan het boek toegevoegd moet worden. De collectie moet boeken ondersteunen.
+- klik op 'manage'
+- klik op 'Add an object to this collection'
+- Kies 'Islandora Internet Archive Book Content Model' uit de list en druk op 'next'.
+- Vul het formulier in en druk op 'ingest'.
+- Voer de volgende stappen uit: [Toevoegen van plaatjes]
