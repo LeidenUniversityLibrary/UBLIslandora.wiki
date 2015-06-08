@@ -2,7 +2,7 @@
 	<code>cd /var/www/drupal/current/sites/default</code>
 <li>installeer het Zen theme (dit Theme ondersteunt Responsive design, is gebaseerd op de nieuwse technieken (HTML5 en CSS3), standaard is de opmaak eenvoudig waardoor alleen opmaak toegevoegd hoeft te worden en niet verwijderd, veel gebruikt en aktueel doorontwikkeld.
 	<code>drush dl zen</code>
-<li>enable het Xen theme
+<li>enable het Zen theme
 	<code>drush pm-enable zen</code>
 <li>run cron na de installatie van het nieuwe theme
 	<code>drush cron</code>
