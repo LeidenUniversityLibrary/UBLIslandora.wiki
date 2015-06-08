@@ -1,5 +1,5 @@
 - log in onder een rol met voldoende rechten
-- open het boek waar het omgaat. Als er nog geen boek is, [maak een boek aan](Maak een boek aan).
+- open het boek waar het omgaat. Als er nog geen boek is, [Aanmaken van een boek](maak een boek aan).
 - klik op 'manage'
 - klik op 'book'
 - klik op:
