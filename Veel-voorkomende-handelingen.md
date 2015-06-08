@@ -8,7 +8,7 @@ Hieronder een beschrijving van een aantal veel voorkomende handelingen die binne
 ### Collecties
 - [Toevoegen bestaande collectie aan een andere collectie](Toevoegen bestaande collectie aan een andere collectie)
 - [Toevoegen bestaande items aan collectie](Toevoegen bestaande items aan collectie)
-- 
+
 ### Boeken
 - [Aanmaken van een boek](Aanmaken van een boek)
 - [Toevoegen van bladzijdes aan een boek](Toevoegen van bladzijdes aan een boek)
