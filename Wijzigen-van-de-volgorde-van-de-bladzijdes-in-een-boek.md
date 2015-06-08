@@ -1,0 +1,9 @@
+- log in onder een rol met voldoende rechten
+- open het boek waar het omgaat. Als er nog geen boek is, [maak een boek aan](Aanmaken van een boek).
+- klik op 'manage'
+- klik op 'book'
+- klik op 'Reorder Pages'
+- wijzig de volgorde van de bladzijdes door de bladzijde op de juiste plaats te slepen
+- eventueel kunnen meerdere bladzijdes tegelijk worden verplaatst met de 'Quick reorder' onderaan de bladzijde. Vul de bladzij nummers in die verplaatst moeten worden, in het 'move pages' veld. Vul een bladzij nummer in waarna de bovenstaande bladzijdes moeten komen, in het veld 'insert after'. Druk op 'go'.
+- herhaal bovenstaande stappen totdat alle bladzijdes in de juiste volgorde staan
+- klik op 'save changes'
