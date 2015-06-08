@@ -1,1 +1,7 @@
-invulen
+- log in onder een rol met voldoende rechten
+- navigeer naar het item wat de bitstream bevat waarvan de naam gewijzigd moet worden
+- klik op 'manage'
+- klik op 'Properties'
+- Wijzig het Item Label naar de juiste naam 
+- Klik op 'Update properties'
+- Klik het kruisje rechts naast de manage tab.
