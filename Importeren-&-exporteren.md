@@ -25,5 +25,6 @@ Algemeen:
 
 ## Exporteren
 
+- Exporteren van een boek als een PDF
 - Exporteren van een object als een BagIt
 - Exporteren van een collectie als een BagIt
