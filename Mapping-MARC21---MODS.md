@@ -1,0 +1,74 @@
+<h1>Inleiding</h1>
+Bij een export uit DigiTool worden MARC21 bestanden met beschrijvende metadata aangemaakt. Bij een import in Islandora is MODS beschrijvende metadata nodig. Hieronder de gekozen mapping tussen deze twee formaten.
+
+<h1>Signature</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='099']/subfield[@code='a']
+MODS: <location><shelfLocator>
+het shelfmark/signatuur wordt nu ook als id gebruikt.
+MODS: <identifier type="local">
+
+<h1>Issue title</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']
+<titleInfo><title>	
+
+
+<h1>Extent</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='300']/subfield[@code='a']
+MODS: <physicalDescription><extent>
+
+<h1>Journal title</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']
+MODS: <relatedItem type="host"><title>
+	
+<h1>PID</h1>	
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='o']
+MODS: <relatedItem type="host"><identifier type="pid">
+
+<h1>Location</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='852']/subfield[@code='a']
+MODS: <location><physicalLocation> 
+
+
+
+<h1>Voorbeeld van een hele MODS</h1>	
+<code>	
+<mods xmlns="http://www.loc.gov/mods/v3" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <titleInfo>
+    <title>dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']</title>
+  </titleInfo>
+  <typeOfResource>still image</typeOfResource>
+  <originInfo>
+    <dateIssued></dateIssued>
+    <publisher></publisher>
+    <place>
+      <placeTerm authority="marccountry" type="code"></placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text"></placeTerm>
+    </place>
+  </originInfo>
+  <digitalOrigin>digitized other analog</digitalOrigin>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <abstract></abstract>
+  <physicalDescription>
+	<extent>dmdSec/mdWrap/xmlData/record/subfield[@tag='300']/subfield[@code='a']</extent>
+    <form authority="marcform">nonprojected graphic</form>
+  </physicalDescription>
+  <location>
+	<shelfLocator>dmdSec/mdWrap/xmlData/record/subfield[@tag='099']/subfield[@code='a']</shelfLocator>
+	<physicalLocation>dmdSec/mdWrap/xmlData/record/subfield[@tag='852']/subfield[@code='a']</physicalLocation>
+  </location>
+  <identifier type="local">dmdSec/mdWrap/xmlData/record/subfield[@tag='099']/subfield[@code='a']</identifier>
+  <note>Voorbeeld notitie</note>
+  <accessCondition></accessCondition>
+  <subject></subject>
+  <relatedItem type="host">
+    <titleInfo>
+		<title>dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']</title>
+	</titleInfo>
+    <identifier type="local">dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='o']</identifier>
+  </relatedItem>
+</mods>
+</code>
