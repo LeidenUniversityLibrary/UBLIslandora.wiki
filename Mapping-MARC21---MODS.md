@@ -3,30 +3,30 @@ Bij een export uit DigiTool worden MARC21 bestanden met beschrijvende metadata a
 
 <h1>Signature</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='099']/subfield[@code='a']
-MODS: <location><shelfLocator>
+MODS: ```xml<location><shelfLocator>```
 het shelfmark/signatuur wordt nu ook als id gebruikt.
-MODS: <identifier type="local">
+MODS: ```xml<identifier type="local">```
 
 <h1>Issue title</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']
-<titleInfo><title>	
+MODS: ```xml<titleInfo><title>	```
 
 
 <h1>Extent</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='300']/subfield[@code='a']
-MODS: <physicalDescription><extent>
+MODS: ```xml<physicalDescription><extent>```
 
 <h1>Journal title</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']
-MODS: <relatedItem type="host"><title>
+MODS: ```xml<relatedItem type="host"><title>```
 	
 <h1>PID</h1>	
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='o']
-MODS: <relatedItem type="host"><identifier type="pid">
+MODS: ```xml<relatedItem type="host"><identifier type="pid">```
 
 <h1>Location</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='852']/subfield[@code='a']
-MODS: <location><physicalLocation> 
+MODS: ```xml<location><physicalLocation> ```
 
 
 
