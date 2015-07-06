@@ -31,7 +31,7 @@ MODS: <location><physicalLocation>
 
 
 <h1>Voorbeeld van een hele MODS</h1>	
-<code>	
+```xml
 <mods xmlns="http://www.loc.gov/mods/v3" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <titleInfo>
     <title>dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']</title>
@@ -72,3 +72,4 @@ MODS: <location><physicalLocation>
   </relatedItem>
 </mods>
 </code>
+```
