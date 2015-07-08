@@ -1,6 +1,6 @@
 ## Importeren
 
-Binnen Islandora zijn er diverse manieren om data te importeren. Omdat het formaat van de data en de structuur van de verschillende objecten ook sterk kan variëren, is er op dit moment geen eenduidige manier om willekeurige data te importeren.
+Binnen Islandora zijn er diverse manieren om data te importeren. Omdat het formaat van de data en de structuur van de verschillende objecten ook sterk kan variëren, is er op dit moment geen eenduidige manier om data afkomstig uit verschillende systemen te importeren.
 Hieronder volgt een overzicht van bekende manieren om te importeren opgedeeld in twee delen:
 
 ### Importeren via het web
@@ -15,12 +15,13 @@ Hieronder een overzicht van de mogelijkheden om via het web te importeren:
 
 ### Importeren van batches
 
-Specifiek:
+Specifieke methoden voor de UBL:
 - Importeren van METSen vanuit DigiTool
 
 Algemeen:
 - Importeren van TIF bestanden via drush
-- Importeren van boeken via drush
+- Importeren van boeken via rush
+- Importeren van een BagIt
 - Importeren van Fedora objecten
 
 ## Exporteren
