@@ -18,15 +18,17 @@ DigiTool kan via een webinterface data exporteren:
 `Export Related Objects:       Vink aan`   
 * klik op Next.
 * Bevestig de job door op Confirm te klikken
+* Op de server staat het resultaat na enige tijd in:
+  `/SOD1/prod/dtl/export`
 
 ### Wijzig de structuur van de data
 
 Het script deti kan de geëxporteerde uit DigiTool omzetten in een ZIP bestand dat geschikt is om te importeren in Islandora.
-Het script is te vinden op de DigiTool server (socrates) in de volgende directory:
-> /exlibris/dtl/ubbeheer/dtl_export_to_islandora
+Het script is te vinden op de DigiTool server (socrates) in de volgende directory:   
+`/exlibris/dtl/ubbeheer/dtl_export_to_islandora`
 
-Het script is op de volgende manier te starten:
-> perl deti /directory/waar/export/van/digitool/staat/ /uitvoer/directory/
+Het script is op de volgende manier te starten:   
+`perl deti /directory/waar/export/van/digitool/staat/ /uitvoer/directory/`
 
 Waarbij:
 * **perl deti**
