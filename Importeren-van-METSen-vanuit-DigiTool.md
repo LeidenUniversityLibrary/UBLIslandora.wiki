@@ -6,10 +6,10 @@ Hieronder de uitleg voor de verschillende stappen:
 DigiTool kan via een webinterface data exporteren:
 
 * ga met Internet Explorer naar http://socrates.leidenuniv.nl/mng (andere browsers werken niet goed).
-* login met je usernaam/password van Digitool
+* login met je usernaam/password van Digitool in op LEI01
 * kies uit het menu de optie Maintenance en vink aan Export Digitool Entities en klik middenonderaan de pagina op Next.
-* selecteer de parent van het object dat je wilt exporteren en klik op Search.
-* klik op Next. Dan komt het volgende scherm en dat vul je als volgt in:   
+* zoek hier naar de gewenste METSen: kies voor advanced search en zoek in elk geval op entity type contains METS file
+* Als de juiste METSen gevonden zijn, klik je op Next. Dan komt het volgende scherm en dat vul je als volgt in:   
 `Parallel processes: 		laat staan op 1`   
 `Export directory: 		geef een betekenisvolle naam, bv. de shelfmark.`   
 `Transform using (.xsl file): 	leeg laten`   
@@ -19,7 +19,7 @@ DigiTool kan via een webinterface data exporteren:
 * klik op Next.
 * Bevestig de job door op Confirm te klikken
 * Op de server staat het resultaat na enige tijd in:
-  `/SOD1/prod/dtl/export`
+  `/SOD1/prod/dtl/export/je_eigen_betekenisvolle_naam/`
 
 ### Wijzig de structuur van de data
 
@@ -28,13 +28,13 @@ Het script is te vinden op de DigiTool server (socrates) in de volgende director
 `/exlibris/dtl/ubbeheer/dtl_export_to_islandora`
 
 Het script is op de volgende manier te starten:   
-`perl deti /directory/waar/export/van/digitool/staat/ /uitvoer/directory/`
+`perl deti /SOD1/prod/dtl/export/je_eigen_betekenisvolle_naam/ /uitvoer/directory/`
 
 Waarbij:
 * **perl deti**
   de aanroep naar het script. Kan ook /exlibris/dtl/ubbeheer/dtl_export_to_islandora/deti zijn.
-* **/directory/waar/export/van/digitool/staat/**
-  De directory waar de export van DigiTool staat. Over het algemeen staan in deze directory de directories digital_entities en streams.
+* **/SOD1/prod/dtl/export/je_eigen_betekenisvolle_naam/**
+  De directory waar de export van DigiTool staat. Deze directory bevat de directories digital_entities en streams.
 * **/uitvoer/directory/**
   De uitvoer directory waar het ZIP bestand komt te staan dat in Islandora geïmporteerd kan worden. Let er op dat er voldoende schijfruimte beschikbaar is hier.
 
@@ -42,5 +42,37 @@ Het kan even duren voordat het script klaar is.
 
 ### Verplaats data naar islandora server
 
+In de opgegeven directory staat nu op de digitaal server een zip bestand klaar. Verplaats dit bestand (in binary format) naar de Islandora server, bijv. met behulp van WinSCP.
+
 
 ### Importeer de data in Islandora
+
+Hierna kan de data vanaf de commandline van de Islandora server geīmporteerd worden via een rush commando. De volledige tekst is te vinden op https://coalliance.atlassian.net/wiki/display/AI7D/Using+drush+to+batch+ingest+multiple+Book+objects
+
+Het drush commando is:   
+`drush
+-v
+--root=/var/www/drupal/drupal-7.36
+--uri=http://islandora-o.leidenuniv.nl/
+--user=user_name
+islandora_book_batch_preprocess
+--namespace=islandora
+--parent=urn_van_collectie
+--content_models=islandora:bookCModel
+--create_pdfs
+--type=zip
+--target=/home/bnm_test.zip`
+
+Waarbij:
+* **drush -v** 
+   start crush op met veel logging aan
+* **--root=/var/www/drupal/drupal-7.36** 
+* **--uri=http://islandora-o.leidenuniv.nl/**
+* **--user=user_name
+* **islandora_book_batch_preprocess
+* **--namespace=islandora
+* **--parent=urn_van_collectie
+* **--content_models=islandora:bookCModel
+* **--type=zip
+* **--target=/home/bnm_test.zip`
+
