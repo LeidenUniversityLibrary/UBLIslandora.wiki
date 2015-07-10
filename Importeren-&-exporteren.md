@@ -8,7 +8,7 @@ Hieronder volgt een overzicht van bekende manieren om te importeren opgedeeld in
 Via het web kunnen 1 of meerdere objecten per keer geïmporteerd worden in Islandora. Aangezien de bestanden geüpload moeten worden, is de beperkende factor de grootte van de bestanden. Op dit moment kunnen bestanden niet groter zijn dan 128 MB per upload.
 Hieronder een overzicht van de mogelijkheden om via het web te importeren:
 
-- Importeren van een TIF bestand met een formulier via het web
+- [Importeren van een TIF bestand met een formulier via het web](Toevoegen van plaatjes)
 - Importeren van TIF bestanden via het web
 - Importeren van een boek als losse bestanden via het web
 - Importeren van een boek als een zip bestand via het web
