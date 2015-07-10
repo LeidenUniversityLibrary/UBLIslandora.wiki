@@ -49,18 +49,21 @@ In de opgegeven directory staat nu op de digitaal server een zip bestand klaar. 
 
 Hierna kan de data vanaf de commandline van de Islandora server geīmporteerd worden via een rush commando. De volledige tekst is te vinden op https://coalliance.atlassian.net/wiki/display/AI7D/Using+drush+to+batch+ingest+multiple+Book+objects
 
-Het drush commando is:   
+Het importeren gaat in 2 stappen, namelijk een proefproces stap en daarna het echte importeren:
+
+Het rush commando voor de preproces stap is (wijzig de _schuingedrukte_ waarden!):   
+
 `drush
 -v
 --root=/var/www/drupal/drupal-7.36
 --uri=http://islandora-o.leidenuniv.nl/
---user=_user-name_
+--user=`_user-name_`
 islandora_book_batch_preprocess
 --namespace=islandora
---parent=_urn-van-collectie_
+--parent=`_urn-van-collectie_`
 --content_models=islandora:bookCModel
 --type=zip
---target=_/path/to/books.zip_`
+--target=`_/path/to/books.zip_
 
 Waarbij:
 * **drush -v** 
@@ -84,5 +87,11 @@ Waarbij:
 * **--target=_/path/to/books.zip_`**
    het pad naar het books.zip bestand wat eerder gegenereerd is.
 
-Wijzig in elk geval de schuingedrukte waarden binnen deze commandline.
+Hierna voer je de stap uit voor het echte importeren. Dat doe je met onderstaande commandline (wijzig de _schuingedrukte_ waarde):
 
+`drush
+-v
+--root=/var/www/drupal/drupal-7.36
+--uri=http://islandora-o.leidenuniv.nl/
+--user=`_user-name_`
+islandora_batch_ingest`
