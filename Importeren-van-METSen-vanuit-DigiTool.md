@@ -54,25 +54,35 @@ Het drush commando is:
 -v
 --root=/var/www/drupal/drupal-7.36
 --uri=http://islandora-o.leidenuniv.nl/
---user=user_name
+--user=_user-name_
 islandora_book_batch_preprocess
 --namespace=islandora
---parent=urn_van_collectie
+--parent=_urn-van-collectie_
 --content_models=islandora:bookCModel
---create_pdfs
 --type=zip
---target=/home/bnm_test.zip`
+--target=_/path/to/books.zip_`
 
 Waarbij:
 * **drush -v** 
-   start crush op met veel logging aan
+   start drush op met veel logging aan
 * **--root=/var/www/drupal/drupal-7.36** 
+   de root directory van de drush installatie opp de server
 * **--uri=http://islandora-o.leidenuniv.nl/**
-* **--user=user_name
-* **islandora_book_batch_preprocess
-* **--namespace=islandora
-* **--parent=urn_van_collectie
-* **--content_models=islandora:bookCModel
-* **--type=zip
-* **--target=/home/bnm_test.zip`
+   de URL van de Islandora site
+* **--user=_user-name_**
+   de gebruikersnaam van een drupal user waaronder geïmporteerd wordt
+* **islandora_book_batch_preprocess**
+   hiermee wordt aangegeven dat het hier gaat om een boek dat geïmporteerd wordt
+* **--namespace=islandora**
+   de namespace die gebruikt wordt voor de te importeren nieuwe objecten. Deze moet al bekend zijn binnen Islandora
+* **--parent=_urn-van-collectie_**
+   de identifier van de te gebruiken collectie, bijv. islandora:109
+* **--content_models=islandora:bookCModel**
+   de content models die gebruikt worden
+* **--type=zip**
+   het type invoerbestand wat gebruikt wordt
+* **--target=_/path/to/books.zip_`**
+   het pad naar het books.zip bestand wat eerder gegenereerd is.
+
+Wijzig in elk geval de schuingedrukte waarden binnen deze commandline.
 
