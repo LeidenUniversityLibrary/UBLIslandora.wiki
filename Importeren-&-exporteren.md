@@ -16,7 +16,7 @@ Hieronder een overzicht van de mogelijkheden om via het web te importeren:
 ### Importeren van batches
 
 Specifieke methoden voor de UBL:
-- Importeren van METSen vanuit DigiTool
+- [Importeren van METSen vanuit DigiTool](Importeren van METSen vanuit DigiTool)
 
 Algemeen:
 - Importeren van TIF bestanden via drush
