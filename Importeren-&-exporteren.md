@@ -11,7 +11,7 @@ Hieronder een overzicht van de mogelijkheden om via het web te importeren:
 - [Importeren van een TIF bestand met een formulier via het web](Toevoegen van plaatjes)
 - [Importeren van TIF bestanden via het web](Importeren van TIF bestanden via het web)
 - [Importeren van een boek als losse bestanden via het web](Aanmaken van een boek)
-- Importeren van een boek als een zip bestand via het web
+- [Importeren van een boek als een zip bestand via het web](Importeren van een boek als een zip bestand via het web)
 
 ### Importeren van batches
 
