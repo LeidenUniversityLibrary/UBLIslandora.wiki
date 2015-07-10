@@ -20,7 +20,7 @@ Specifieke methoden voor de UBL:
 
 Algemeen:
 - Importeren van TIF bestanden via drush
-- Importeren van boeken via rush
+- Importeren van boeken via drush
 - Importeren van een BagIt
 - Importeren van Fedora objecten
 
