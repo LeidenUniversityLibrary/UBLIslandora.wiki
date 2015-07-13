@@ -1,0 +1,2 @@
+Het importeren van een BagIt bestand staat nog in de kinderschoenen. Helaas kan nu alleen een heel specifiek BagIt bestand geïmporteerd worden.
+Zie https://github.com/t4k/bag_importer voor meer informatie.
