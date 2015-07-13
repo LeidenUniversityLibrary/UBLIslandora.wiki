@@ -1,23 +1,42 @@
-Het importeren van boeken via de commandline met behulp van rush wordt in detail beschreven op https://coalliance.atlassian.net/wiki/display/AI7D/Using+drush+to+batch+ingest+multiple+Book+objects
+Het importeren van boeken via de commandline met behulp van drush wordt in detail beschreven op https://coalliance.atlassian.net/wiki/display/AI7D/Using+drush+to+batch+ingest+multiple+Book+objects
 
 Om boeken via drush te importeren moeten ze in een zip bestand staan met het volgende formaat:
 * zip bestand
-* * boek titel een
-* * * page001
-* * * * OBJ.tif
-* * * page002
-* * * * OBJ.tif
-* * * page003
-* * * * OBJ.tif
-* * boek titel twee
-* * * page001
-* * * * OBJ.tif
-* * * page002
-* * * * OBJ.tif
-* * * page003
-* * * * OBJ.tif
+  * boek titel een
+    * page001
+      * OBJ.tif
+    * page002
+      * OBJ.tif
+    * page003
+      * OBJ.tif
+    * etcetera
+  * boek titel twee
+    * page001
+      * OBJ.tif
+    * page002
+      * OBJ.tif
+    * page003
+      * OBJ.tif
+    * etcetera
+  * etcetera
 
-Het importeren gaat in 2 stappen, namelijk een proefproces stap en daarna het echte importeren:
+
+Dus per boek is er een directory. Binnen de boek directory zijn er per bladzijde een directory met daarin een OBJ.tif bestand. Eventueel kan in de boek directory een MODS.xml opgenomen worden waarin de metadata van het boek staat. Ook kan er op bladzijde niveau een MODS.xml bestand opgenomen worden, mocht de bladzijde eigen metadata hebben. Ook kan op bladzijde niveau een OCR.txt bestand opgenomen worden voor de OCR van die bladzijde. Dit zou er dan zo uitzien:
+
+* zip bestand
+  * boek titel een
+    * MODS.xml
+    * page001
+      * OBJ.tif
+      * OCR.txt
+    * etcetera
+  * etcetera
+
+
+Wanneer deze bestandsstructuur klaar is, kan het gezipt worden in 1 zip bestand. Dit zip bestand moet dan verplaatst worden naar de islandora server.
+
+
+Het eigenlijke importeren gaat in 2 stappen, namelijk een preproces stap en daarna het echte importeren:
 
 Het drush commando voor de preproces stap is (wijzig de _schuingedrukte_ waarden!):   
 
