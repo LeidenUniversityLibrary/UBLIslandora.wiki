@@ -19,13 +19,13 @@ Specifieke methoden voor de UBL:
 - [Importeren van METSen vanuit DigiTool](Importeren van METSen vanuit DigiTool)
 
 Algemeen:
-- Importeren van TIF bestanden via drush
-- [Importeren van boeken via drush](Importeren van boeken via rush)
-- Importeren van een BagIt
-- Importeren van Fedora objecten
+- [Importeren van TIF bestanden via drush](Importeren van TIF bestanden via drush)
+- [Importeren van boeken via drush](Importeren van boeken via drush)
+- [Importeren van Fedora objecten](Importeren van Fedora objecten)
+- [Importeren van BagIt bestanden](Importeren van BagIt bestanden)
 
 ## Exporteren
 
-- Exporteren van een boek als een PDF
-- Exporteren van een object als een BagIt
-- Exporteren van een collectie als een BagIt
+- [Exporteren van een boek als een PDF](Exporteren van een boek als een PDF)
+- [Exporteren van een object als een BagIt](Exporteren van een object als een BagIt)
+- [Exporteren van een collectie als een BagIt](Exporteren van een collectie als een BagIt)
