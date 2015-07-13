@@ -47,11 +47,11 @@ In de opgegeven directory staat nu op de digitaal server een zip bestand klaar. 
 
 ### Importeer de data in Islandora
 
-Hierna kan de data vanaf de commandline van de Islandora server geīmporteerd worden via een rush commando. De volledige tekst is te vinden op https://coalliance.atlassian.net/wiki/display/AI7D/Using+drush+to+batch+ingest+multiple+Book+objects
+Hierna kan de data vanaf de commandline van de Islandora server geīmporteerd worden via een drush commando. De volledige tekst is te vinden op https://coalliance.atlassian.net/wiki/display/AI7D/Using+drush+to+batch+ingest+multiple+Book+objects
 
 Het importeren gaat in 2 stappen, namelijk een proefproces stap en daarna het echte importeren:
 
-Het rush commando voor de preproces stap is (wijzig de _schuingedrukte_ waarden!):   
+Het drush commando voor de preproces stap is (wijzig de _schuingedrukte_ waarden!):   
 
 `drush
 -v
