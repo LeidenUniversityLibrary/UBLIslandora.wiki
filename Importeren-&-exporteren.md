@@ -26,6 +26,14 @@ Algemeen:
 
 ## Exporteren
 
+Ook exporteren kan op verschillende manieren. Ook hierbij is het formaat sterk afhankelijk van de gekozen export methode. Het exporteren van batches is momenteel alleen mogelijk vanuit Fedora.
+
+### Exporteren via het web
+
 - [Exporteren van een boek als een PDF](Exporteren van een boek als een PDF)
 - [Exporteren van een object als een BagIt](Exporteren van een object als een BagIt)
 - [Exporteren van een collectie als een BagIt](Exporteren van een collectie als een BagIt)
+
+### Exporteren van batches
+
+ - [Exporteren in batch via Fedora command line](Exporteren in batch via Fedora command line)
