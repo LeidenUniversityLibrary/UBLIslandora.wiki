@@ -32,7 +32,7 @@ Ook exporteren kan op verschillende manieren. Ook hierbij is het formaat sterk a
 
 - [Exporteren van een boek als een PDF](Exporteren van een boek als een PDF)
 - [Exporteren van een object als een BagIt](Exporteren van een object als een BagIt)
-- [Exporteren van een collectie als een BagIt](Exporteren van een collectie als een BagIt)
+- [Exporteren van een collectie als een BagIt](Exporteren van een object als een BagIt)
 
 ### Exporteren van batches
 
