@@ -37,3 +37,46 @@ Ook exporteren kan op verschillende manieren. Ook hierbij is het formaat sterk a
 ### Exporteren van batches
 
  - [Exporteren in batch via Fedora command line](Exporteren in batch via Fedora command line)
+
+## Voor- en nadelen methoden
+Er zijn diverse manieren om data te importeren. Hieronder volgen de voor- en nadelen van de te kiezen methoden.
+
+### Web Ingest
+
+#### Voordeel
+Kan gebruikt worden door BC medewerkers
+Voor gebruikelijke content types wordt alles automatisch afgehandeld
+Software wordt onderhouden door de foundation
+
+#### Nadelen
+Zeer kleine hoeveelheden (minder dan in MEGI)
+Een ZIP bestand met een strikt format
+Langzaam
+In het project gaan we minder gebruikelijke content types tegen komen die niet ondersteunt worden
+
+### Batch ingest Islandora
+
+#### Voordeel
+Voor gebruikelijke content types wordt alles automatisch afgehandeld
+Software wordt onderhouden door de foundation
+
+#### Nadelen
+Runnen vanaf de command line en daardoor niet geschikt voor BC medewerkers
+De bestandsnamen van TIFF bestanden kunnen niet origineel blijven
+De performance van front end van de productie server wordt nadelig beïnvloed
+Er wordt geen controle van de benodigde vrije schijfruimte uitgevoerd
+In het project gaan we minder gebruikelijke content types tegen komen die niet ondersteunt worden
+Bestaande identifiers kunnen niet meegenomen worden
+
+### Batch ingest Fedora
+
+#### Voordeel
+Ook minder gebruikelijke content types kunnen verwerkt worden
+Verschillende streams kunnen onafhankelijk van elkaar verwerkt worden; het maken van afgeleiden hoeft niet gelijktijdig met het maken van OCR.
+Voorbedreiding ingest kan op een ander systeem uitgevoerd kunnen worden, waardoor de performance van de productie niet beïnvloed wordt
+Als we iets zelfbouwen kunnen we het ook geschikt maken voor BC medewerkers
+
+#### Nadelen
+Zelftbouw of aansluiten bij bestaande zelfbouw projecten
+Eigen zelfbouw software wordt niet onderhouden door de foundation
+
