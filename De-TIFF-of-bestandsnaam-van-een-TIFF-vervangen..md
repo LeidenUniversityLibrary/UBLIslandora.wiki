@@ -20,4 +20,12 @@ TIFF toevoegen
 * Klik op open
 * Kies Upload
 * Kies Add Datastraem
-* 
+
+* Klik op het tabblad manage
+* Klik op de knop Properties
+* Pas het Item Label aan juiste bestandsnaam (zonder extensie .tif)
+
+* Klik op het tabblad manage
+* Klik op de knop Page
+* Kies Create Images
+* Klik op Create Images
