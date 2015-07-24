@@ -35,11 +35,16 @@ Daarnaast bestaat er een database in ofwel MySQL, of Tab telimited textfile met 
 
 **Collectie (DigiTool)**
 
-└	Item (enkelvoudige items met metadata)
-└	Bitstream (TIFF master of JPEG)
-└	Bitstream (JPEG en/of ofJP2)
-└	Bitstream (1 of meer JPEG thumbnail)
+`└	Item (enkelvoudige items met metadata)`
 
+
+`└	Bitstream (TIFF master of JPEG)`
+
+
+`└	Bitstream (JPEG en/of ofJP2)`
+
+
+`└	Bitstream (1 of meer JPEG thumbnail)`
 
 
 ### Relaties
@@ -64,14 +69,23 @@ Bestandsnamen: betekenisloos
 
 Collectie (de collectie ChinaVision; beschrijvende metadata converteren naar MODS, inclusief de externe file met extra MD)
 
-└	Deelcollectie (collegereeks)
-└	Item (enkelvoudige items met metadata)
-└	Bitstream (TIFF master of JPEG)
-└	Bitstream (JPEG ofJP2)
-└	Bitstream (JPEG thumbnail)
-Indien mogelijk verdubbeling files verwijderen
+`└	Deelcollectie (collegereeks)`
 
-* Batchingest en/of formulier: batchingest
+
+`└	Item (enkelvoudige items met metadata)`
+
+
+`└	Bitstream (TIFF master of JPEG)`
+
+
+`└	Bitstream (JPEG ofJP2)`
+
+
+`└	Bitstream (JPEG thumbnail)`
+
+
+Indien mogelijk verdubbeling files verwijderen
+Batchingest en/of formulier: batchingest
 
 ## Implementatie
 * 	Keuze solutionpacks
@@ -93,5 +107,5 @@ Indien mogelijk verdubbeling files verwijderen
 * 	Overdracht
 
 ## Communicatie
-* 	Wie moet er ingelicht worden over veranderingen
+Wie moet er ingelicht worden over veranderingen
 Contactpersoon: Alice de Jong
