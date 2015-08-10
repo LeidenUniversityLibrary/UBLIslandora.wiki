@@ -11,6 +11,9 @@ MODS: ```xml<identifier type="local">```
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']
 MODS: ```xml<titleInfo><title>	```
 
+<h1>originInfo date manufacture</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='260']/subfield[@code='g']
+MODS: ```xml<originInfo><dateOther type="manufacture">	```
 
 <h1>Extent</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='300']/subfield[@code='a']
