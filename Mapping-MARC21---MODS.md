@@ -1,6 +1,11 @@
 <h1>Inleiding</h1>
 Bij een export uit DigiTool worden MARC21 bestanden met beschrijvende metadata aangemaakt. Bij een import in Islandora is MODS beschrijvende metadata nodig. Hieronder de gekozen mapping tussen deze twee formaten.
 
+
+<h1>Classification</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='084']/subfield[@code='a']
+MODS: ```xml<classification>	```
+
 <h1>Signature</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='099']/subfield[@code='a']
 MODS: ```xml<location><shelfLocator>```
