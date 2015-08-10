@@ -36,6 +36,10 @@ MODS: ```xml<note>```
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='534']/subfield[@code='a']
 MODS: ```xml<note type="original version">```
 
+<h1>Note - Original location</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='535']/subfield[@code='a']
+MODS: ```xml<note type="original location">```
+
 <h1>Journal title</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']
 MODS: ```xml<relatedItem type="host"><title>```
