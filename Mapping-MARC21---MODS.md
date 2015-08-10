@@ -87,6 +87,8 @@ MODS: ```xml<location><physicalLocation> ```
   <identifier type="local">dmdSec/mdWrap/xmlData/record/subfield[@tag='099']/subfield[@code='a']</identifier>
   <note>Voorbeeld notitie</note>
   <accessCondition></accessCondition>
+  <note>Thesis (M.A.)--Yale University, 1974.</note>
+  <note type="original version">Yu Zhuoyun. PALACES OF THE FORBIDDEN CITY. London: Viking, 1984, p. 68, pl. 46, below. (SI 16.C.7)</note>
   <subject></subject>
   <relatedItem type="host">
     <titleInfo>
