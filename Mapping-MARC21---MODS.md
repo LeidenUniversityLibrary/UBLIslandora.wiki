@@ -19,6 +19,18 @@ MODS: ```xml<originInfo><dateOther type="manufacture">	```
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='300']/subfield[@code='a']
 MODS: ```xml<physicalDescription><extent>```
 
+<h1>physicalDescription</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='340']/subfield[@code='3']
+MODS: ```xml<physicalDescription><type="physical description">```
+
+<h1>General note</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='500']/subfield[@code='a']
+MODS: ```xml<note>```
+
+<h1>Note - Main entry of original</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='534']/subfield[@code='a']
+MODS: ```xml<note type="original version">```
+
 <h1>Journal title</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']
 MODS: ```xml<relatedItem type="host"><title>```
