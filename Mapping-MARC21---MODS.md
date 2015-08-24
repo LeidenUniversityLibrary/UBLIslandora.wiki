@@ -24,7 +24,7 @@ MODS: ```xml<originInfo><dateOther type="manufacture">	```
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='300']/subfield[@code='a']
 MODS: ```xml<physicalDescription><extent>```
 
-<h1>physicalDescription</h1>
+<h1>Materials specified</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='340']/subfield[@code='3']
 MODS: ```xml<physicalDescription><type="physical description">```
 
