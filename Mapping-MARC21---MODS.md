@@ -48,6 +48,12 @@ MODS: ```xml<note type="original location">```
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='655']/subfield[@code='a']
 MODS: ```xml<genre>```
 
+<h1>Genre - attribute authority</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='655']/subfield[@code='2']
+letop: het betreft hier het attribuut: authority=""
+MODS: ```xml<genre authority="">```
+
+
 <h1>Journal title</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']
 MODS: ```xml<relatedItem type="host"><titleInfo><title>```
@@ -69,7 +75,7 @@ MODS: ```xml<location><physicalLocation> ```
     <title>dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']</title>
   </titleInfo>
   <typeOfResource>still image</typeOfResource>
-  <genre>portraits</genre>
+  <genre authority="aat">portraits</genre>
   <originInfo>
     <dateIssued></dateIssued>
     <publisher></publisher>
