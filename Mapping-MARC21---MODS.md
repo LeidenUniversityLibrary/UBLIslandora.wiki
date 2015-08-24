@@ -28,6 +28,10 @@ MODS: ```xml<physicalDescription><extent>```
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='340']/subfield[@code='3']
 MODS: ```xml<physicalDescription><type="physical description">```
 
+<h1>Materials applied to surface</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='340']/subfield[@code='c']
+MODS: ```xml<extent>```
+
 <h1>General note</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='500']/subfield[@code='a']
 MODS: ```xml<note>```
@@ -39,6 +43,10 @@ MODS: ```xml<note type="original version">```
 <h1>Note - Original location</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='535']/subfield[@code='a']
 MODS: ```xml<note type="original location">```
+
+<h1>Genre</h1>
+MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='655']/subfield[@code='a']
+MODS: ```xml<genre>```
 
 <h1>Journal title</h1>
 MARC: dmdSec/mdWrap/xmlData/record/subfield[@tag='773']/subfield[@code='t']
@@ -61,6 +69,7 @@ MODS: ```xml<location><physicalLocation> ```
     <title>dmdSec/mdWrap/xmlData/record/subfield[@tag='245']/subfield[@code='a']</title>
   </titleInfo>
   <typeOfResource>still image</typeOfResource>
+  <genre>portraits</genre>
   <originInfo>
     <dateIssued></dateIssued>
     <publisher></publisher>
