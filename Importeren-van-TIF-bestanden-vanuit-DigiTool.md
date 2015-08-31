@@ -5,13 +5,13 @@ Hieronder de uitleg voor de verschillende stappen:
 
 DigiTool kan via een webinterface data exporteren:
 
-* ga met Internet Explorer naar http://socrates.leidenuniv.nl/mng (andere browsers werken niet goed).
+* ga met Internet Explorer in compatibility mode naar http://socrates.leidenuniv.nl/mng (andere browsers werken niet goed).
 * login met je usernaam/password van Digitool in op LEI01
 * kies uit het menu de optie Maintenance en vink aan Export Digitool Entities en klik middenonderaan de pagina op Next.
-* zoek hier naar de gewenste bestanden: kies voor advanced search en zoek in elk geval op entity type contains bestanden file
-* Als de juiste bestanden en gevonden zijn, klik je op Next. Dan komt het volgende scherm en dat vul je als volgt in:   
+* zoek hier naar de gewenste objecten: kies voor advanced search en op usage type VIEW
+* Als de juiste objecten gevonden zijn, klik je op Next. Dan komt het volgende scherm en dat vul je als volgt in:   
 `Parallel processes: 		laat staan op 1`   
-`Export directory: 		geef een betekenisvolle naam, bv. de shelfmark.`   
+`Export directory: 		geef een betekenisvolle naam, bv. de shelfmark of de naam van de collectie.`   
 `Transform using (.xsl file): 	leeg laten`   
 `Format: 			extended digital entities`   
 `Include Stream:               Vink aan`   
