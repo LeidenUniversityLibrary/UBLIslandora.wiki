@@ -23,16 +23,16 @@ DigiTool kan via een webinterface data exporteren:
 
 ### Wijzig de structuur van de data
 
-Het script deti kan de geëxporteerde uit DigiTool omzetten in een ZIP bestand dat geschikt is om te importeren in Islandora.
+Het script deti_books kan de geëxporteerde uit DigiTool omzetten in een ZIP bestand dat geschikt is om te importeren in Islandora.
 Het script is te vinden op de DigiTool server (socrates) in de volgende directory:   
 `/exlibris/dtl/ubbeheer/dtl_export_to_islandora`
 
 Het script is op de volgende manier te starten:   
-`perl deti /SOD1/prod/dtl/export/je_eigen_betekenisvolle_naam/ /uitvoer/directory/`
+`perl deti_books /SOD1/prod/dtl/export/je_eigen_betekenisvolle_naam/ /uitvoer/directory/`
 
 Waarbij:
-* **perl deti**
-  de aanroep naar het script. Kan ook /exlibris/dtl/ubbeheer/dtl_export_to_islandora/deti zijn.
+* **perl deti_books**
+  de aanroep naar het script. Kan ook /exlibris/dtl/ubbeheer/dtl_export_to_islandora/deti_books zijn.
 * **/SOD1/prod/dtl/export/je_eigen_betekenisvolle_naam/**
   De directory waar de export van DigiTool staat. Deze directory bevat de directories digital_entities en streams.
 * **/uitvoer/directory/**
