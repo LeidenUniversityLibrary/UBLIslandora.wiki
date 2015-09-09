@@ -7,3 +7,5 @@
 ### [Implementeren van een Theme](Implementeren van een Theme)
 
 ### [Conversie documenten](Conversie documenten)
+
+### [Code aanpassingen](Code aanpassingen)
