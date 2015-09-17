@@ -1,15 +1,17 @@
-Deze aanpassing voegt een nieuwe actie toe aan de Islandora Batch queue voor een specifieke set, namelijk het verwijderen (purge) van alle items in deze set.
-Dit is handig als een bepaalde importeer actie mis is gegaan.
+Deze aanpassing voegt twee nieuwe acties toe:
+
+- aan de Islandora Batch queue voor een specifieke set, namelijk het verwijderen (purge) van alle items in deze set. Dit is handig als een bepaalde importeer actie mis is gegaan.
+- aan collectie zodat alle items met een bepaalde content model verwijderd kunnen worden
 
 ### Installatie
 
-Plaats onderstaande bestanden in de directory 'ubl_batch_queue_purge_items' in de directory modules van de betreffende Drupal site.
+Plaats onderstaande bestanden in de directory 'ubl_batch_purge_items' in de directory modules van de betreffende Drupal site.
 
 Vergeet niet de module hierna te activeren binnen de Drupal site via admin/modules
 
 ### Bestanden
 
-De onderstaande bestanden en directories moeten binnen ubl_batch_queue_purge_items worden aangemaakt:
+De onderstaande bestanden en directories moeten binnen ubl_batch_purge_items worden aangemaakt:
 
 #### includes
 
