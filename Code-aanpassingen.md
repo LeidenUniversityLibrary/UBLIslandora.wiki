@@ -6,4 +6,4 @@ De volgende code aanpassingen zijn tot nu toe gedaan:
 
 ##### [User Interface changes](User Interface changes)
 
-##### [Batch queue purge items](Batch queue purge items) 
+##### [Batch purge items](Batch purge items) 
