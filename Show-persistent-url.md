@@ -15,14 +15,9 @@ De onderstaande bestanden en directories moeten binnen ubl_show_persistent_url w
 
 ##### ubl_show_persistent_url.css
 
-    A.ublpersistentbutton {
-      visibility: hidden;
-    }
-    
     #page-title > A.ublpersistentbutton {
-      visibility: visible;
       background-color: white;
-      font-size: 14px;
+      font-size: 40%;
       padding: 5px;
       border: solid black 1px;
       margin-left: 15px;
@@ -33,28 +28,30 @@ De onderstaande bestanden en directories moeten binnen ubl_show_persistent_url w
       -webkit-border-radius: 4px;
       -moz-border-radius: 4px;
       border-radius: 4px;
+      white-space: nowrap;
     }
     
     #page-title > A.ublpersistentbutton:hover {
       text-decoration: none;
     }
 
-
 #### js
 
 ##### ubl_show_persistent_url.js
 
     jQuery(document).ready(function() {
-      var button = jQuery('.ublpersistentbutton');
       var pagetitle = jQuery('#page-title');
+      var button = jQuery(pagetitle).find('.ublpersistentbutton');
       if (pagetitle && button) {
-        pagetitle.append(button);
+        var title = button.data('title');
+        if (title) {
+          button.html(title);
+        }
         button.click(function (e) {
           var url = jQuery(this).attr('href');
           prompt('Copy / paste the URL below',url);
           e.preventDefault();
         }); 
-        button.show();
       }
     })
     
@@ -82,7 +79,7 @@ De onderstaande bestanden en directories moeten binnen ubl_show_persistent_url w
     stylesheets[all][] = css/ubl_show_persistent_url.css    
 
 #### ubl_show_persistent_url.module
-
+    
     <?php
     
     /**
@@ -92,23 +89,22 @@ De onderstaande bestanden en directories moeten binnen ubl_show_persistent_url w
      */
     
     /**
-     * Alters breadcrumbs used on Solr search results and within Islandora views.
+     * Alter display output after it has been generated.
      *
-     * @param array $breadcrumbs
-     *   Breadcrumbs array to be altered by reference. Each element is markup.
-     * @param string $context
-     *   Where the alter is originating from for distinguishing.
      * @param AbstractObject $object
-     *   (Optional) AbstractObject representing object providing breadcrumb path
+     *   A Tuque AbstractObject being operated on.
+     * @param array $rendered
+     *   The array of rendered views.
      */
     
-    function ubl_show_persistent_url_islandora_breadcrumbs_alter(&$breadcrumbs, $context, $object = NULL) {
+    function ubl_show_persistent_url_islandora_view_object_alter(&$object, &$rendered) {
       if ($object) {
+        $title = drupal_get_title();
         $label = t('persistent url');
         $url = $_SERVER['REQUEST_SCHEME'] . '://' . $_SERVER['HTTP_HOST'] . "/islandora/object/" . $object->id;
         $class = "ublpersistentbutton";
-        $link = "<A href=\"$url\" class=\"$class\">$label</A>";
-        array_push($breadcrumbs,$link);
+        $title .= " <A href=\"$url\" class=\"$class\" data-title=\"$label\"></A>";
+        drupal_set_title($title, PASS_THROUGH);
       }
     }
-
+    
