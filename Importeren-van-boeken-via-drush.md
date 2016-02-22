@@ -3,19 +3,19 @@ Het importeren van boeken via de commandline met behulp van drush wordt in detai
 Om boeken via drush te importeren moeten ze in een zip bestand staan met het volgende formaat:
 * zip bestand
   * boek titel een
-    * page001
+    * 001
       * OBJ.tif
-    * page002
+    * 002
       * OBJ.tif
-    * page003
+    * 003
       * OBJ.tif
     * etcetera
   * boek titel twee
-    * page001
+    * 001
       * OBJ.tif
-    * page002
+    * 002
       * OBJ.tif
-    * page003
+    * 003
       * OBJ.tif
     * etcetera
   * etcetera
