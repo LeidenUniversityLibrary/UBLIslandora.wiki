@@ -11,3 +11,5 @@
 ### [Code aanpassingen](Code aanpassingen)
 
 ### [Tweaken User Interface](Tweaken User Interface)
+
+### [Installeren module vanaf github](Installeren-module-vanaf-github)
