@@ -1,5 +1,14 @@
 Het importeren van tijdschriften via de commandline met behulp van drush wordt in detail beschreven op https://wiki.duraspace.org/display/ISLANDORA/Islandora+Newspaper+Batch
 
+Voordat met importeren begonnen kan worden, moet aan de volgende voorwaarden voldaan zijn:
+ - De Islandora Newspaper Batch module moet geïnstalleerd zijn. 
+ - De collectie waarin ingeladen wordt, moet de volgende collectie policies hebben: 
+   - Collection Content Model
+   - Newspaper Content Model
+   - Newspaper Issue Content Model
+   - Newspaper Page Content Model
+
+
 Om tijdschriften via drush te importeren moeten ze in een directory structuur staan met het volgende formaat:
 * hoofddirectory
   * issue001
