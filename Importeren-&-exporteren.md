@@ -22,6 +22,7 @@ Specifieke methoden voor de UBL:
 Algemeen:
 - [Importeren van TIF bestanden via drush](Importeren van TIF bestanden via drush)
 - [Importeren van boeken via drush](Importeren van boeken via drush)
+- [Importeren van tijdschriften via drush](Importeren van tijdschriften via drush)
 - [Importeren van Fedora objecten via commandline](Importeren van Fedora objecten via commandline)
 - [Importeren van BagIt bestanden](Importeren van BagIt bestanden)
 
