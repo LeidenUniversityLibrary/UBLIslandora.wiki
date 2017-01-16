@@ -22,7 +22,7 @@ De documentatie en code is te vinden op: https://github.com/LeidenUniversityLibr
 
 # Metadata synchronization
 
-Met deze module kan de metadata van een Islandora record gesynchroniseerd kan worden vanuit een externe bron.
+Met deze module kan de metadata van een Islandora record gesynchroniseerd worden vanuit een externe bron.
 De documentatie en code is te vinden op:
 https://github.com/LeidenUniversityLibrary/UBLIslandora/tree/master/ubl_metadata_synchronization
 
