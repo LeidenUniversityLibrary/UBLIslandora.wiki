@@ -20,6 +20,12 @@ De documentatie en code is te vinden op: https://github.com/LeidenUniversityLibr
 Met deze module kan gecontroleerd worden of alle datastreams van een object er zijn.
 De documentatie en code is te vinden op: https://github.com/LeidenUniversityLibrary/UBLIslandora/tree/master/ubl_check_datastreams
 
+# Islandora export
+
+Met deze module kan via drush een export gemaakt worden van bijv. de objecten van een collectie uit Islandora. Welke data geëxporteerd moet worden kan worden opgegeven via een ini file. Ook kunnen eventueel datastreams geëxporteerd worden.
+De documentatie en code is te vinden op: 
+https://github.com/LeidenUniversityLibrary/UBLIslandora/tree/master/ubl_islandora_export
+
 # Metadata synchronization
 
 Met deze module kan de metadata van een Islandora record gesynchroniseerd worden vanuit een externe bron.
@@ -35,4 +41,3 @@ De code is te vinden op: https://github.com/LeidenUniversityLibrary/UBLIslandora
 De documentatie over het maken van workflows: https://github.com/LeidenUniversityLibrary/UBLIslandora/blob/master/ubl_prepare_ingest/HOWTO.md
 
 Technische documentatie over de werking van de module: https://github.com/LeidenUniversityLibrary/UBLIslandora/blob/master/ubl_prepare_ingest/TECHNICAL.txt
-
