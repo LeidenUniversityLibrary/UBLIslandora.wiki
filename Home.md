@@ -2,7 +2,7 @@
 
 ### [Veel voorkomende handelingen](Veel voorkomende handelingen)
 
-### [Importeren & exporteren](Importeren en exporteren)
+### [Importeren en exporteren](Importeren en exporteren)
 
 ### [Implementeren van een Theme](Implementeren van een Theme)
 
