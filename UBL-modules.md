@@ -42,8 +42,9 @@ https://github.com/LeidenUniversityLibrary/UBLIslandora/tree/master/ubl_metadata
 
 Met deze module kunnen workflows gebouwd worden die data omzet naar ingest data voor Islandora.
 
-De code is te vinden op: https://github.com/LeidenUniversityLibrary/UBLIslandora/tree/master/ubl_prepare_ingest
+De code is te vinden op: https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest
 
-De documentatie over het maken van workflows: https://github.com/LeidenUniversityLibrary/UBLIslandora/blob/master/ubl_prepare_ingest/HOWTO.md
+De documentatie over het maken van workflows: 
+https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest/HOWTO.md
 
-Technische documentatie over de werking van de module: https://github.com/LeidenUniversityLibrary/UBLIslandora/blob/master/ubl_prepare_ingest/TECHNICAL.txt
+Technische documentatie over de werking van de module: https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest/TECHNICAL.txt
