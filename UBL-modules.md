@@ -45,6 +45,6 @@ Met deze module kunnen workflows gebouwd worden die data omzet naar ingest data 
 De code is te vinden op: https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest
 
 De documentatie over het maken van workflows: 
-https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest/HOWTO.md
+https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest/blob/master/HOWTO.md
 
-Technische documentatie over de werking van de module: https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest/TECHNICAL.txt
+Technische documentatie over de werking van de module: https://github.com/LeidenUniversityLibrary/islandora_prepare_ingest/blob/master/TECHNICAL.txt
