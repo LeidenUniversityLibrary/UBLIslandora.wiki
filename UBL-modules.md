@@ -18,7 +18,7 @@ De documentatie en code zijn te vinden op: https://github.com/LeidenUniversityLi
 
 # Batch modify
 
-Met deze module kunnen in batch datastreams toegevoegd of gegenereerd worden, labels gewijzigd of datastreams verwijderd worden.
+Met deze module kunnen in batch datastreams toegevoegd of gegenereerd worden, labels gewijzigd of datastreams verwijderd worden. Deze module vervangt "Batch ingest datastreams".
 De documentatie en code zijn te vinden op:
 https://github.com/LeidenUniversityLibrary/islandora_batch_modify
 
