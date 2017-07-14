@@ -16,6 +16,12 @@ De documentatie en code zijn te vinden op: https://github.com/LeidenUniversityLi
 Met deze module kunnen in batch datastreams toegevoegd of gegenereerd worden.
 De documentatie en code zijn te vinden op: https://github.com/LeidenUniversityLibrary/UBLIslandora/tree/master/ubl_batch_ingest_datastreams
 
+# Batch modify
+
+Met deze module kunnen in batch datastreams toegevoegd of gegenereerd worden, labels gewijzigd of datastreams verwijderd worden.
+De documentatie en code zijn te vinden op:
+https://github.com/LeidenUniversityLibrary/islandora_batch_modify
+
 # Batch purge items
 
 Met deze module kunnen in batch items verwijderd worden uit collecties of uit een batch set.
