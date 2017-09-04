@@ -3,7 +3,7 @@
 Handles worden binnen Islandora gebruikt voor alle objecten. Als op scharrelaar-p1 nieuwe objecten worden ingelezen dan worden voor die objecten automatisch handles aangemaakt. De instellingen (op admin/islandora/islandora-handle) staan zo dat "https://digitalcollections.universiteitleiden.nl/" als hostname wordt gebruikt, zodat nieuwe handles altijd dit domein gebruiken (dus bij de publieke site uitkomen) en niet "scharrelaar-p1...".
 Helaas wordt niet standaard de alias van de URL gebruikt, dus handle 1887.1/item:99999 gaat nog naar https://digitalcollections.universiteitleiden.nl/islandora/object/item:99999
 
-## batch handles vervangen
+## Batch handles vervangen
 
 Om meerdere handles te vervangen zodat ze de juiste (alias) url gebruiken, is een bestand nodig waarin staat welke handle naar welke URL moet. Dit bestand ziet een als volgt uit:
 
@@ -27,8 +27,24 @@ Daarna een lege regel.
 
 Deze drie regels herhalen voor alle te wijzigen handles.
 
-De batch vervanging kan gestart worden met de volgende regel (als root uitvoeren):
+De batch vervanging kan gestart worden met de volgende regel (als root uitvoeren op scharrelaar-p3):
 
 `/hs/hsj-7.3.1/bin/hdl-genericbatch absoluut_pad_naar_batch_bestand`
 
 Meer informatie is te vinden in hoofdstuk 4 van https://www.handle.net/tech_manual/HN_Tech_Manual_8.pdf
+
+## Handle naar datastream
+
+Om een handle URL direct naar een datastream te kunnen leiden, moet je een urlappend query toevoegen. De waarde van urlappend wordt toegevoegd aan de geredirecte URL van de handle.
+
+`http://hdl.handle.net/1887.1/item:99999?urlappend=/datastream/TN/view`
+wordt geredirect naar
+`https://digitalcollections.universiteitleiden.nl/view/item/99999/datastream/TN/view`
+en toont de thumbnail (TN) van dit object.
+
+## Handle controleren
+
+Natuurlijk kan je een handle controleren of deze naar de juiste URL gaat door de handle URL in een browser in te typen. Maar dit kan ook sneller zonder redirect. Hiervoor moet je `?noredirect` aan de handle URL toevoegen:
+`http://hdl.handle.net/1887.1/item:99999?noredirect`
+
+Je krijgt dan te zien waar de handle naar verwijst en wanneer deze voor het laatst gewijzigd is.
